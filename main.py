@@ -2,7 +2,10 @@
 # Programa principal
 # Concesionario - Victor Gil
 
-from funciones_vehiculos import buscar_por_marca as buscar_por_marca, mostrar_vehiculo as mostrar_vehiculo, total_inventario as total_inventario ##mostrar_vehiculo, total_inventario
+from funciones_vehiculos import (buscar_por_marca as buscar_por_marca,
+                                mostrar_vehiculo as mostrar_vehiculo, 
+                                total_inventario as total_inventario, 
+                                buscar_disponibles as buscar_disponibles)
 
 inventario = [
     {"marca": "Toyota",    "modelo": "Corolla", "año": 2020, "color": "Rojo",   "km": 15000, "precio": 20000.00, "disponible": True},
@@ -16,3 +19,4 @@ for v in inventario:
 
 total_inventario(inventario)
 buscar_por_marca(inventario, "Toyota")
+buscar_disponibles(inventario)

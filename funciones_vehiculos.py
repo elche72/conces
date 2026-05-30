@@ -36,3 +36,15 @@ def buscar_por_marca(inventario, marca):
     if encontrados == 0:
         print(f"  No se encontraron vehículos de la marca {marca}")
     print(f"  Encontrados: {encontrados}")
+
+def buscar_disponibles(inventario):
+    print("\n=== VEHÍCULOS DISPONIBLES ===")
+    disponibles = 0
+    for v in inventario:
+        if v['disponible']:
+            mostrar_vehiculo(v)
+            disponibles += 1
+    if disponibles == 0:
+        print("  No hay vehículos disponibles")
+    print(f"  Total disponibles: {disponibles}")
+    
